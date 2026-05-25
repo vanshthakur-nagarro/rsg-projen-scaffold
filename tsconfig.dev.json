@@ -25,7 +25,7 @@
     "strictNullChecks": true,
     "strictPropertyInitialization": true,
     "stripInternal": true,
-    "target": "es5",
+    "target": "ES2015",
     "types": [
       "node",
       "react",
@@ -48,7 +48,8 @@
       "@/*": [
         "./*"
       ]
-    }
+    },
+    "rootDir": "."
   },
   "include": [
     "pages/**/*.ts",
