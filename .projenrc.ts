@@ -10,5 +10,11 @@ const project = new web.NextJsTypeScriptProject({
   // devDeps: [],             /* Build dependencies for this module. */
   // packageName: undefined,  /* The "name" in package.json. */
   // tailwind: true,          /* Setup Tailwind CSS as a PostCSS plugin. */
+  tsconfig: {
+    compilerOptions: {
+      target: "ES2015",
+      rootDir: ".",
+    },
+  },
 });
 project.synth();
